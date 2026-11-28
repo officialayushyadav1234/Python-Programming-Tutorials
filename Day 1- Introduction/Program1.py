@@ -1,1 +1,5 @@
 print("Welcome to Python Programming!")
+print(12)
+print(5.6)
+print('Hi Doston')
+print('Hi Python',12,34.67,'Thank you !!')
